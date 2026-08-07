@@ -6,9 +6,9 @@ I'm a front-end developer, designer and illustrator, experimenting with design d
 
 #### Work
 
-- I'm currently building the best theme in the world: [Dracula Theme](https://draculatheme.com) | [Dracula PRO](https://gumroad.com/a/320709843/tPfIDt);
+- I'm currently building the best theme in the world: [Dracula Theme](https://draculatheme.com) | [Dracula Pro](https://gumroad.com/a/320709843/tPfIDt);
 - Pushing pixels at [Resend](https://resend.com/home) & various other startups;
-- Previously, I helped build [Koala](https://getkoala.com) (now acquired) to supercharge outbound sales.
+- Previously, I helped build [Koala](https://getkoala.com) (acquired by Cursor) to supercharge outbound sales.
 
 #### Connect
 
