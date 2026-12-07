@@ -2,7 +2,7 @@
 
 But you might know me as Luxa or Luxonauta!
 
-I'm a senior front-end and design engineer who draws, experimenting with design details that feel like magic.
+I'm a senior front-end and design engineer, experimenting with design details that feel like magic.
 
 #### Work
 
